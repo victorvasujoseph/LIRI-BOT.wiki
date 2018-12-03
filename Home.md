@@ -48,3 +48,5 @@ Sample Screen Shots:
 
 ![](https://github.com/victorvasujoseph/LIRI-BOT/blob/master/images/Screen%20Shot%202018-12-02%20at%203.21.23%20PM.png)
 
+![](https://github.com/victorvasujoseph/LIRI-BOT/blob/master/images/Screen%20Shot%202018-12-02%20at%203.22.44%20PM.png)
+
