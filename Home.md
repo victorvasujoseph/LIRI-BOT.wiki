@@ -38,6 +38,8 @@ Using the fs Node package, LIRI will take the text inside of random.txt and then
 It would run spotify-this-song for "I Want it That Way," as follows the text in random.txt.
 Edit the text in random.txt to test out the feature for movie-this and concert-this.
 
+Sample Screen Shots:
 
+![](https://github.com/victorvasujoseph/LIRI-BOT/blob/master/images/Screen%20Shot%202018-12-02%20at%203.21.01%20PM.png)
 
 
