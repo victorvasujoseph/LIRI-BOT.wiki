@@ -40,7 +40,7 @@ Edit the text in random.txt to test out the feature for movie-this and concert-t
 
 Sample Screen Shots:
 
-![](https://github.com/victorvasujoseph/LIRI-BOT/blob/master/images/Screen%20Shot%202018-12-02%20at%203.21.01%20PM.png)
+![](https://github.com/victorvasujoseph/LIRI-BOT/blob/master/images/Fix.png)
 
 ![](https://github.com/victorvasujoseph/LIRI-BOT/blob/master/images/Screen%20Shot%202018-12-02%20at%203.21.09%20PM.png)
 
